@@ -19,9 +19,9 @@
 
 ### Membres du groupe
 
-| N°  | Nom         | Prénom          | Numéro d'étudiant | E-mail                    | Identifiant Git (pseudo et e-mail des commits)   |
-| --- | ----------- | --------------- | ----------------- | ------------------------- | ------------------------------------------------ |
-| 1   | NJATOSOA    | Abrahama Mavana | ETU 4792          | eppsteinalcaida@gmail.com | pseudo:NMavana & e-mail: mavanabrahama@gmail.com |
+| N°  | Nom         | Prénom          | Numéro d'étudiant | E-mail                    | Identifiant Git (pseudo et e-mail des commits)         |
+| --- | ----------- | --------------- | ----------------- | ------------------------- | ------------------------------------------------------ |
+| 1   | NJATOSOA    | Abrahama Mavana | ETU 4792          | eppsteinalcaida@gmail.com | pseudo:NMavana & e-mail: mavanabrahama@gmail.com       |
 | 2   | ANDRYRAKOTO | Diary Messi     | ETU 5068          | diarymessidiary@gmail.com | pseudo: DiaryMessi & e-mail: diarymessidiary@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Abrahama Mavana       | Antigravity       | terminé |                       |
 | 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
 | 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot    | terminé | `454a424`             |
 | 3     | Fiche produit                                                     | Abrahama Mavana       | Antigravity       | terminé |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
+| 5     | Backoffice : modification                                         |                       |                   |         |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |         |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |         |                       |
 
 ---
 
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
-| 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
-| 15/12/2026           | 16:05 | 16:09 | Diary Messi | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id` | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424` | OK |
-| 15/12/2026           | 16:14 | 16:17 | Abrahama Mavana | 3     | Ajout de `fiche_produit()`, vue `fiche.php` avec calcul dynamique du total, route `/produit/@id` et `WelcomeController::product()` | `app/Model/ProduitModel.php`, `app/views/fiche.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php` | - | OK |
+| Date       | Début | Fin   | Auteur          | Étape | Travail réalisé                                                                                                                           | Fichiers touchés                                                                                                                                                                          | Commit(s)                                  | Résultat (OK, partiel, bloqué) |
+| ---------- | ----- | ----- | --------------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------ |
+| 15/12/2026 | 15:33 | 15:45 | mavana          | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php`                  | -                                          | OK                             |
+| 15/12/2026 | 15:57 | 16:00 | Diary Messi     | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun                                                         | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php`                        | `4be968e`                                  | OK                             |
+| 15/12/2026 | 16:05 | 16:09 | Diary Messi     | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id`                       | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424`                                  | OK                             |
+| 15/12/2026 | 16:14 | 16:17 | Abrahama Mavana | 3     | Ajout de `fiche_produit()`, vue `fiche.php` avec calcul dynamique du total, route `/produit/@id` et `WelcomeController::product()`        | `app/Model/ProduitModel.php`, `app/views/fiche.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`                                                                      | `c2bc599779cecbf4497dbfa482fa47eb1daaac4e` | OK                             |
 
 ---
 
@@ -143,11 +143,11 @@ tu fait le etape 2 dans et creer un autre branche et pusher
 
 ### Récapitulatif des prompts
 
-| N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-| --- | ------ | ----- | --------------------------------------------- | ------ |
-| 1   | mavana | 0     | utilisée telle quelle                         | -      |
-| 2   | Diary Messi | 1 | utilisée après modification | `4be968e` |
-| 3   | Diary Messi | 2 | utilisée après modification | `454a424` |
+| N°  | Auteur      | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit    |
+| --- | ----------- | ----- | --------------------------------------------- | --------- |
+| 1   | mavana      | 0     | utilisée telle quelle                         | -         |
+| 2   | Diary Messi | 1     | utilisée après modification                   | `4be968e` |
+| 3   | Diary Messi | 2     | utilisée après modification                   | `454a424` |
 
 ---
 
@@ -187,16 +187,16 @@ git shortlog -sne --all
 
 ## 7. Auto-évaluation
 
-| Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
-| ----- | --------------------------- | -------------------------------- |
-| 0     |                             |                                  |
-| 1     | oui                         | Catégories affichées depuis SQLite dans le header commun. |
+| Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues                                                   |
+| ----- | --------------------------- | ---------------------------------------------------------------------------------- |
+| 0     |                             |                                                                                    |
+| 1     | oui                         | Catégories affichées depuis SQLite dans le header commun.                          |
 | 2     | oui                         | Trois produits de démonstration par catégorie; images issues des assets existants. |
-| 3     |                             |                                  |
-| 4     |                             |                                  |
-| 5     |                             |                                  |
-| 6     |                             |                                  |
-| 7     |                             |                                  |
+| 3     |                             |                                                                                    |
+| 4     |                             |                                                                                    |
+| 5     |                             |                                                                                    |
+| 6     |                             |                                                                                    |
+| 7     |                             |                                                                                    |
 
 ---
 
