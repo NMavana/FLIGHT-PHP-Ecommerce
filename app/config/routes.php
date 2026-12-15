@@ -20,4 +20,5 @@ $controller = new WelcomeController($app, new CategorieModel($database), new Pro
 $router->group('', function (Router $router) use ($controller): void {
     $router->get('/', [$controller, 'index']);
     $router->get('/categorie/@id:[0-9]+', [$controller, 'category']);
+    $router->get('/produit/@id:[0-9]+', [$controller, 'product']);
 }, [SecurityHeadersMiddleware::class]);
