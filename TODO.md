@@ -13,7 +13,7 @@
 | Promotion / groupe                                      | P19 Groupe B                                        |
 | Date du TD                                              | 2026/12/15                                          |
 | Dépôt Git (URL)                                         | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
-| Branche rendue                                          | `main`                                              |
+| Branche rendue                                          | `feature/etape-1-categories`                        |
 | Dernier commit rendu (hash)                             |                                                     |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
 
@@ -22,7 +22,7 @@
 | N°  | Nom         | Prénom          | Numéro d'étudiant | E-mail                    | Identifiant Git (pseudo et e-mail des commits)   |
 | --- | ----------- | --------------- | ----------------- | ------------------------- | ------------------------------------------------ |
 | 1   | NJATOSOA    | Abrahama Mavana | ETU 4792          | eppsteinalcaida@gmail.com | pseudo:NMavana & e-mail: mavanabrahama@gmail.com |
-| 2   | ANDRYRAKOTO | Diary Messi     | ETU 5068          | diarymessidiary@gmail.com |                                                  |
+| 2   | ANDRYRAKOTO | Diary Messi     | ETU 5068          | diarymessidiary@gmail.com | pseudo: DiaryMessi & e-mail: diarymessidiary@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -35,7 +35,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
 | 3     | Fiche produit                                                     |                       |                   |        |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
@@ -51,10 +51,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
 | -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| _Exemple_ 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
 | 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
-| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
-| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
+| 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
 
 ---
 
@@ -91,28 +89,28 @@ implementez le view alors
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15/12/2026 15:57
+- **Auteur :** Diary Messi
+- **Outil et modèle :** GitHub Copilot
+- **Étape concernée :** Étape 1 : catégories
+- **Objectif visé :** Créer une branche, réaliser l'étape 1 du sujet, mettre à jour ce journal et pousser les changements sur GitHub.
 
 **Prompt envoyé :**
 
 ```text
-
+tu travaille dans ce repo , et tu creer un autre branche et dans ce branche tu travaille et tu le push sur github et tu fait e tache etape 1 dans le @file:TD-ecommerce-FlightPHP.pdf  et completez le todo.md et n oubliez pas de fetch regulierement
 ```
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+> Une branche dédiée a été créée depuis `origin/main`. Le schéma SQLite, le modèle et le menu dynamique ont été ajoutés, puis vérifiés par PHPStan et par une requête HTTP avec une catégorie temporaire.
 
-**Utilisation de la réponse :**
+**Utilisation de la réponse :** `utilisée après modification`
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+- **Modifications faites par l'étudiant et raison :** L'implémentation a été adaptée à l'architecture FlightPHP déjà présente et les alertes PHPStan ont été corrigées.
+- **Vérification :** `composer analyse`, `php -l` sur les fichiers PHP modifiés et test HTTP confirmant qu'une quatrième catégorie ajoutée dans SQLite apparaît avec son lien `/categorie/4`.
+- **Fichier(s) et commit concernés :** `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` ; commit `4be968e`.
+- **Explication personnelle :** À rédiger individuellement par Diary Messi.
 
 _(ajouter autant de blocs que nécessaire)_
 
@@ -121,7 +119,7 @@ _(ajouter autant de blocs que nécessaire)_
 | N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 | --- | ------ | ----- | --------------------------------------------- | ------ |
 | 1   | mavana | 0     | utilisée telle quelle                         | -      |
-| 2   |        |       |                                               |        |
+| 2   | Diary Messi | 1 | utilisée après modification | `4be968e` |
 
 ---
 
@@ -164,7 +162,7 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 | ----- | --------------------------- | -------------------------------- |
 | 0     |                             |                                  |
-| 1     |                             |                                  |
+| 1     | oui                         | Catégories affichées depuis SQLite dans le header commun. |
 | 2     |                             |                                  |
 | 3     |                             |                                  |
 | 4     |                             |                                  |
@@ -184,4 +182,5 @@ git shortlog -sne --all
 - [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [x] Le fichier `sql/schema.sql` crée la table `categorie` et insère les catégories de départ
+- [x] Les lignes d'exemple ont été supprimées
