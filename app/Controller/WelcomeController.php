@@ -72,6 +72,7 @@ class WelcomeController
     private function renderPage(string $view, array $data = [], string $title = 'Hexashop'): void
     {
         $data['categories'] = $this->categorieModel->liste_categories();
+        $data['cspNonce'] = (string) $this->app->get('csp_nonce');
 
         $this->app->render('partials/header', ['categories' => $data['categories']], 'header');
         $this->app->render('partials/footer', [], 'footer');

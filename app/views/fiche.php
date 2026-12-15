@@ -1,9 +1,9 @@
 <?php
-/** @var array{id: int, nom: string, prix: float, description: string, note: int, photo: string, categorie_id: int} $produit */
+/** @var array{id: int, nom: string, prix: float, description: string, note: int, photo: string, categorie_id: int, photos: array<int, string>} $produit */
+/** @var string $cspNonce */
 $productName = htmlspecialchars($produit['nom'], ENT_QUOTES, 'UTF-8');
 $productDescription = htmlspecialchars($produit['description'], ENT_QUOTES, 'UTF-8');
 $rating = max(0, min(5, $produit['note']));
-$photo = rawurlencode(basename($produit['photo']));
 $unitPrice = (float) $produit['prix'];
 ?>
     <!-- ***** Main Banner Area Start ***** -->
@@ -27,7 +27,14 @@ $unitPrice = (float) $produit['prix'];
             <div class="row">
                 <div class="col-lg-8">
                     <div class="left-images">
-                        <img src="/assets/images/<?= $photo ?>" alt="<?= $productName ?>">
+                        <?php foreach ($produit['photos'] as $photo): ?>
+                            <?php
+                            $photoUrl = strpos($photo, 'uploads/') === 0
+                                ? '/' . $photo
+                                : '/assets/images/' . rawurlencode(basename($photo));
+                            ?>
+                            <img src="<?= htmlspecialchars($photoUrl, ENT_QUOTES, 'UTF-8') ?>" alt="<?= $productName ?>">
+                        <?php endforeach; ?>
                     </div>
                 </div>
                 <div class="col-lg-4">
@@ -63,7 +70,7 @@ $unitPrice = (float) $produit['prix'];
     </section>
     <!-- ***** Product Area Ends ***** -->
 
-    <script>
+    <script nonce="<?= htmlspecialchars($cspNonce, ENT_QUOTES, 'UTF-8') ?>">
         (function () {
             var qtyInput = document.querySelector('#product input[name="quantity"]');
             var totalEl = document.getElementById('product-total');

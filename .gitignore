@@ -6,3 +6,5 @@
 /packaging/
 /app/log/*
 !/app/log/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep

@@ -37,7 +37,9 @@ $categoryName = htmlspecialchars((string) $category['nom'], ENT_QUOTES, 'UTF-8')
             <?php foreach ($products as $product): ?>
                 <?php
                 $productName = htmlspecialchars($product['nom'], ENT_QUOTES, 'UTF-8');
-                $photo = rawurlencode(basename($product['photo']));
+                $photoUrl = strpos($product['photo'], 'uploads/') === 0
+                    ? '/' . $product['photo']
+                    : '/assets/images/' . rawurlencode(basename($product['photo']));
                 $rating = max(1, min(5, $product['note']));
                 ?>
                 <div class="col-lg-4 col-md-6">
@@ -48,7 +50,7 @@ $categoryName = htmlspecialchars((string) $category['nom'], ENT_QUOTES, 'UTF-8')
                                     <li><a href="/produit/<?= $product['id'] ?>" aria-label="Voir <?= $productName ?>"><i class="fa fa-eye"></i></a></li>
                                 </ul>
                             </div>
-                            <img src="/assets/images/<?= $photo ?>" alt="<?= $productName ?>">
+                            <img src="<?= htmlspecialchars($photoUrl, ENT_QUOTES, 'UTF-8') ?>" alt="<?= $productName ?>">
                         </div>
                         <div class="down-content">
                             <h4><?= $productName ?></h4>
