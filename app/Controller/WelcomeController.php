@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Controller;
 
 use App\Model\CategorieModel;
+use App\Model\ProduitModel;
 use flight\Engine;
 
 class WelcomeController
@@ -15,15 +16,37 @@ class WelcomeController
     /** @var CategorieModel */
     private $categorieModel;
 
-    public function __construct(Engine $app, CategorieModel $categorieModel)
+    /** @var ProduitModel */
+    private $produitModel;
+
+    public function __construct(Engine $app, CategorieModel $categorieModel, ProduitModel $produitModel)
     {
         $this->app = $app;
         $this->categorieModel = $categorieModel;
+        $this->produitModel = $produitModel;
     }
 
     public function index(): void
     {
         $this->renderPage('home', [], 'Hexashop - Accueil');
+    }
+
+    public function category(string $categoryId): void
+    {
+        $category = $this->categorieModel->findById((int) $categoryId);
+        if ($category === null) {
+            $this->app->notFound();
+            return;
+        }
+
+        $this->renderPage(
+            'products',
+            [
+                'category' => $category,
+                'products' => $this->produitModel->produits_par_categorie($category['id']),
+            ],
+            'Hexashop - ' . $category['nom']
+        );
     }
 
     /**
