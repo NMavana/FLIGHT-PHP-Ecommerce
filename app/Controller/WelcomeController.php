@@ -49,6 +49,17 @@ class WelcomeController
         );
     }
 
+    public function product(string $productId): void
+    {
+        $product = $this->produitModel->findForAdmin((int) $productId);
+        if ($product === null) {
+            $this->app->notFound();
+            return;
+        }
+
+        $this->renderPage('single', ['product' => $product], 'Hexashop - ' . $product['nom']);
+    }
+
     /**
      * Rend une vue à l'intérieur du layout commun avec header et footer.
      *

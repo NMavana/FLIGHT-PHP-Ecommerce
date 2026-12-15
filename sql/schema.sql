@@ -1,19 +1,26 @@
 CREATE TABLE categorie (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    nom TEXT NOT NULL
+    nom TEXT NOT NULL UNIQUE CHECK (length(trim(nom)) BETWEEN 1 AND 80)
 );
 
 INSERT INTO categorie (nom) VALUES ('Men''s'), ('Women''s'), ('Kid''s');
 
 CREATE TABLE produit (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    nom TEXT NOT NULL,
-    prix REAL NOT NULL,
+    nom TEXT NOT NULL CHECK (length(trim(nom)) BETWEEN 1 AND 120),
+    prix REAL NOT NULL CHECK (prix > 0),
     description TEXT NOT NULL,
     note INTEGER NOT NULL CHECK (note BETWEEN 1 AND 5),
     photo TEXT NOT NULL,
     categorie_id INTEGER NOT NULL,
     FOREIGN KEY (categorie_id) REFERENCES categorie (id)
+);
+
+CREATE TABLE produit_photo (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    produit_id INTEGER NOT NULL,
+    fichier TEXT NOT NULL,
+    FOREIGN KEY (produit_id) REFERENCES produit (id) ON DELETE CASCADE
 );
 
 INSERT INTO produit (nom, prix, description, note, photo, categorie_id) VALUES
