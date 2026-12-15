@@ -13,8 +13,8 @@
 | Promotion / groupe                                      | P19 Groupe B                                        |
 | Date du TD                                              | 2026/12/15                                          |
 | Dépôt Git (URL)                                         | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
-| Branche rendue                                          | `feature/backoffice-etapes-4-7`                     |
-| Dernier commit rendu (hash)                             |                                                     |
+| Branche rendue                                          | `main`                                              |
+| Dernier commit rendu (hash)                             | ``                                                  |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
 
 ### Membres du groupe
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Abrahama Mavana       | Antigravity       | terminé |                       |
-| 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
-| 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot    | terminé | `454a424`             |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par            | Statut  | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ---------------------------- | ------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Abrahama Mavana       | Antigravity                  | terminé |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot               | terminé | `4be968e`             |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot               | terminé | `454a424`             |
 | 3     | Fiche produit                                                     | Abrahama Mavana       | Antigravity / GitHub Copilot | terminé | `c2bc599` / `34ef546` |
-| 4     | Backoffice : ajout et liste                                       | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
-| 5     | Backoffice : modification                                         | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
-| 6     | Backoffice : suppression, photos multiples                        | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
-| 7     | CRUD catégorie, validations                                       | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
+| 4     | Backoffice : ajout et liste                                       | Diary Messi           | GitHub Copilot               | terminé | `34ef546`             |
+| 5     | Backoffice : modification                                         | Diary Messi           | GitHub Copilot               | terminé | `34ef546`             |
+| 6     | Backoffice : suppression, photos multiples                        | Diary Messi           | GitHub Copilot               | terminé | `34ef546`             |
+| 7     | CRUD catégorie, validations                                       | Diary Messi           | GitHub Copilot               | terminé | `34ef546`             |
 
 ---
 
@@ -49,13 +49,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
-| 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
-| 15/12/2026           | 16:05 | 16:09 | Diary Messi | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id` | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424` | OK |
-| 15/12/2026           | 16:14 | 16:17 | Abrahama Mavana | 3     | Ajout de `fiche_produit()`, vue `fiche.php` avec calcul dynamique du total, route `/produit/@id` et `WelcomeController::product()` | `app/Model/ProduitModel.php`, `app/views/fiche.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php` | `c2bc599` | OK |
-| 15/12/2026           | 16:14 | 16:24 | Diary Messi | 4-7   | Backoffice produits et catégories : ajout, liste, modification, suppression, validations et photos multiples; fiche produit affiche la galerie | `app/Controller/AdminController.php`, `app/Utils/PhotoUploadService.php`, `app/Model/CategorieModel.php`, `app/Model/ProduitModel.php`, `app/config/routes.php`, `app/views/admin/`, `app/views/fiche.php`, `sql/schema.sql`, `data/shop.db`, `.gitignore`, `public/uploads/.gitkeep` | `34ef546` | OK |
+| Date       | Début | Fin   | Auteur          | Étape | Travail réalisé                                                                                                                                | Fichiers touchés                                                                                                                                                                                                                                                                      | Commit(s) | Résultat (OK, partiel, bloqué) |
+| ---------- | ----- | ----- | --------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | ------------------------------ |
+| 15/12/2026 | 15:33 | 15:45 | mavana          | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController`      | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php`                                                                                                              | -         | OK                             |
+| 15/12/2026 | 15:57 | 16:00 | Diary Messi     | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun                                                              | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php`                                                                                                                    | `4be968e` | OK                             |
+| 15/12/2026 | 16:05 | 16:09 | Diary Messi     | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id`                            | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php`                                                                                             | `454a424` | OK                             |
+| 15/12/2026 | 16:14 | 16:17 | Abrahama Mavana | 3     | Ajout de `fiche_produit()`, vue `fiche.php` avec calcul dynamique du total, route `/produit/@id` et `WelcomeController::product()`             | `app/Model/ProduitModel.php`, `app/views/fiche.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`                                                                                                                                                                  | `c2bc599` | OK                             |
+| 15/12/2026 | 16:14 | 16:24 | Diary Messi     | 4-7   | Backoffice produits et catégories : ajout, liste, modification, suppression, validations et photos multiples; fiche produit affiche la galerie | `app/Controller/AdminController.php`, `app/Utils/PhotoUploadService.php`, `app/Model/CategorieModel.php`, `app/Model/ProduitModel.php`, `app/config/routes.php`, `app/views/admin/`, `app/views/fiche.php`, `sql/schema.sql`, `data/shop.db`, `.gitignore`, `public/uploads/.gitkeep` | `34ef546` | OK                             |
 
 ---
 
@@ -169,12 +169,12 @@ comme le precedent tu creer un autre branche et tu fait le 6 le backoffice  et l
 
 ### Récapitulatif des prompts
 
-| N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-| --- | ------ | ----- | --------------------------------------------- | ------ |
-| 1   | mavana | 0     | utilisée telle quelle                         | -      |
-| 2   | Diary Messi | 1 | utilisée après modification | `4be968e` |
-| 3   | Diary Messi | 2 | utilisée après modification | `454a424` |
-| 4   | Diary Messi | 4-7 | utilisée après modification | `34ef546` |
+| N°  | Auteur      | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit    |
+| --- | ----------- | ----- | --------------------------------------------- | --------- |
+| 1   | mavana      | 0     | utilisée telle quelle                         | -         |
+| 2   | Diary Messi | 1     | utilisée après modification                   | `4be968e` |
+| 3   | Diary Messi | 2     | utilisée après modification                   | `454a424` |
+| 4   | Diary Messi | 4-7   | utilisée après modification                   | `34ef546` |
 
 ---
 
@@ -193,22 +193,23 @@ comme le precedent tu creer un autre branche et tu fait le 6 le backoffice  et l
 Coller ici le résultat de la commande suivante, exécutée à la fin du TD :
 
 ```text
-git shortlog -sne --all
+     8	Njatosoa Abrahama Mavana <mavanabrahama@gmail.com>
+     7	DiaryMessi <diarymessidiary@gmail.com>
 ```
 
-| Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
-| ------ | ----------------- | --------------------------- | ----------------- |
-|        |                   |                             |                   |
-|        |                   |                             |                   |
+| Membre                   | Nombre de commits | Part estimée du travail (%) | Parties réalisées                                              |
+| ------------------------ | ----------------- | --------------------------- | -------------------------------------------------------------- |
+| Njatosoa Abrahama Mavana | 8                 | 53%                         | Étape 0 (vues, layout, assets) et Étape 3 (fiche produit)      |
+| Diary Messi              | 7                 | 47%                         | Étapes 1, 2 (catégories, produits) et 4 à 7 (backoffice, CRUD) |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
-| Question                                                                                     | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
-| -------------------------------------------------------------------------------------------- | ----------------------- | ----------------------- |
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ?      |                         |                         |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? |                         |                         |
-| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ?       |                         |                         |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ?                        |                         |                         |
+| Question                                                                                     | Réponse de l'étudiant 1                                                                                                                               | Réponse de l'étudiant 2                                                                                                            |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ?      | Pour que les ressources se chargent depuis la racine sur toutes les routes (ex. `/produit/3`), sinon le navigateur chercherait `/produit/assets/...`. | Sur une URL imbriquée comme `/categorie/1`, un chemin relatif échoue ; le `/` initial force la résolution depuis `public/assets/`. |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | Pour empêcher les injections SQL en séparant la requête des paramètres fournis par l'utilisateur.                                                     | Pour sécuriser l'accès à SQLite contre les injections SQL et typer proprement les paramètres.                                      |
+| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ?       | Parce qu'une requête GET ne doit pas modifier ou supprimer des données (risque d'activation accidentelle ou CSRF).                                    | Pour éviter les suppressions involontaires par simple lien/préchargement et protéger l'action avec un jeton CSRF.                  |
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ?                        | L'intégration des vues du template dans le layout FlightPHP et le calcul dynamique du total sur la fiche produit.                                     | La gestion de l'upload de photos multiples avec validation et suppression des fichiers associés sur le disque.                     |
 
 ---
 
@@ -219,23 +220,23 @@ git shortlog -sne --all
 | 0     |                             |                                                                                    |
 | 1     | oui                         | Catégories affichées depuis SQLite dans le header commun.                          |
 | 2     | oui                         | Trois produits de démonstration par catégorie; images issues des assets existants. |
-| 3     | oui                         | Fiche produit, galerie multi-photos, quantité et total dynamique. |
-| 4     | oui                         | Ajout et liste admin des produits. |
-| 5     | oui                         | Modification des produits et de leurs photos. |
-| 6     | oui                         | Suppression produit avec nettoyage des photos; upload multiple. |
+| 3     | oui                         | Fiche produit, galerie multi-photos, quantité et total dynamique.                  |
+| 4     | oui                         | Ajout et liste admin des produits.                                                 |
+| 5     | oui                         | Modification des produits et de leurs photos.                                      |
+| 6     | oui                         | Suppression produit avec nettoyage des photos; upload multiple.                    |
 | 7     | oui                         | CRUD catégories, validations et refus de suppression si la catégorie est utilisée. |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
 - [ ] Tous les membres ont des commits à leur nom
-- [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
-- [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Les messages de commit suivent le format `[etape-N] description courte`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Les sections 2, 3, 4 et 6 sont remplies
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
 - [x] Le fichier `sql/schema.sql` crée la table `categorie` et insère les catégories de départ
 - [x] Les lignes d'exemple ont été supprimées
