@@ -13,7 +13,7 @@
 | Promotion / groupe                                      | P19 Groupe B                                        |
 | Date du TD                                              | 2026/12/15                                          |
 | Dépôt Git (URL)                                         | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
-| Branche rendue                                          | `feature/etape-1-categories`                        |
+| Branche rendue                                          | `feature/etape-2-produits`                          |
 | Dernier commit rendu (hash)                             |                                                     |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
 
@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
 | 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot    | terminé | `454a424`             |
 | 3     | Fiche produit                                                     |                       |                   |        |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
 | 5     | Backoffice : modification                                         |                       |                   |        |                       |
@@ -53,6 +53,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
 | 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
 | 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
+| 15/12/2026           | 16:05 | 16:09 | Diary Messi | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id` | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424` | OK |
 
 ---
 
@@ -114,12 +115,38 @@ tu travaille dans ce repo , et tu creer un autre branche et dans ce branche tu t
 
 _(ajouter autant de blocs que nécessaire)_
 
+### Prompt n° 3
+
+- **Date et heure :** 15/12/2026 16:05
+- **Auteur :** Diary Messi
+- **Outil et modèle :** GitHub Copilot
+- **Étape concernée :** Étape 2 : produits d'une catégorie
+- **Objectif visé :** Réaliser l'étape 2 sur une nouvelle branche et pousser la branche sur GitHub.
+
+**Prompt envoyé :**
+
+```text
+tu fait le etape 2 dans et creer un autre branche et pusher
+```
+
+**Réponse de l'IA (résumé) :**
+
+> Une branche dédiée a été créée depuis la branche publiée de l’étape 1. Le schéma SQLite contient maintenant des produits liés aux catégories, et une route et une vue affichent les produits de chaque catégorie.
+
+**Utilisation de la réponse :** `utilisée après modification`
+
+- **Modifications faites par l'étudiant et raison :** L’implémentation suit les modèles et le contrôleur déjà présents dans le projet.
+- **Vérification :** `composer analyse`, vérification PHP, trois catégories testées en HTTP et réponse `404` pour une catégorie inexistante; la clé étrangère est également testée.
+- **Fichier(s) et commit concernés :** `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` ; commit `454a424`.
+- **Explication personnelle :** À rédiger individuellement par Diary Messi.
+
 ### Récapitulatif des prompts
 
 | N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 | --- | ------ | ----- | --------------------------------------------- | ------ |
 | 1   | mavana | 0     | utilisée telle quelle                         | -      |
 | 2   | Diary Messi | 1 | utilisée après modification | `4be968e` |
+| 3   | Diary Messi | 2 | utilisée après modification | `454a424` |
 
 ---
 
@@ -163,7 +190,7 @@ git shortlog -sne --all
 | ----- | --------------------------- | -------------------------------- |
 | 0     |                             |                                  |
 | 1     | oui                         | Catégories affichées depuis SQLite dans le header commun. |
-| 2     |                             |                                  |
+| 2     | oui                         | Trois produits de démonstration par catégorie; images issues des assets existants. |
 | 3     |                             |                                  |
 | 4     |                             |                                  |
 | 5     |                             |                                  |
