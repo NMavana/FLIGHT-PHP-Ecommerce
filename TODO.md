@@ -34,10 +34,10 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Abrahama Mavana       | Antigravity       | terminé |                       |
 | 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
 | 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot    | terminé | `454a424`             |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
+| 3     | Fiche produit                                                     | Abrahama Mavana       | Antigravity       | terminé |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
 | 5     | Backoffice : modification                                         |                       |                   |        |                       |
 | 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
@@ -54,6 +54,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
 | 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
 | 15/12/2026           | 16:05 | 16:09 | Diary Messi | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id` | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424` | OK |
+| 15/12/2026           | 16:14 | 16:17 | Abrahama Mavana | 3     | Ajout de `fiche_produit()`, vue `fiche.php` avec calcul dynamique du total, route `/produit/@id` et `WelcomeController::product()` | `app/Model/ProduitModel.php`, `app/views/fiche.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php` | - | OK |
 
 ---
 

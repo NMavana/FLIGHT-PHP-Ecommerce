@@ -49,6 +49,21 @@ class WelcomeController
         );
     }
 
+    public function product(string $productId): void
+    {
+        $produit = $this->produitModel->fiche_produit((int) $productId);
+        if ($produit === null) {
+            $this->app->notFound();
+            return;
+        }
+
+        $this->renderPage(
+            'fiche',
+            ['produit' => $produit],
+            'Hexashop - ' . $produit['nom']
+        );
+    }
+
     /**
      * Rend une vue à l'intérieur du layout commun avec header et footer.
      *
