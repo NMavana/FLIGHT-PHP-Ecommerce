@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace App\Controller;
 
-use App\Model\WelcomeModel;
+use App\Model\CategorieModel;
 use flight\Engine;
 
 class WelcomeController
@@ -12,13 +12,13 @@ class WelcomeController
     /** @var Engine */
     private $app;
 
-    /** @var WelcomeModel */
-    private $welcomeModel;
+    /** @var CategorieModel */
+    private $categorieModel;
 
-    public function __construct(Engine $app, WelcomeModel $welcomeModel)
+    public function __construct(Engine $app, CategorieModel $categorieModel)
     {
         $this->app = $app;
-        $this->welcomeModel = $welcomeModel;
+        $this->categorieModel = $categorieModel;
     }
 
     public function index(): void
@@ -33,9 +33,9 @@ class WelcomeController
      */
     private function renderPage(string $view, array $data = [], string $title = 'Hexashop'): void
     {
-        $categories = $data['categories'] ?? [];
+        $data['categories'] = $this->categorieModel->liste_categories();
 
-        $this->app->render('partials/header', ['categories' => $categories], 'header');
+        $this->app->render('partials/header', ['categories' => $data['categories']], 'header');
         $this->app->render('partials/footer', [], 'footer');
         $this->app->render($view, $data, 'contenu');
         $this->app->render('layout', ['titre' => $title]);
