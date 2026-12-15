@@ -25,7 +25,6 @@ $router->group('', function (Router $router) use ($controller, $adminController)
     $router->get('/', [$controller, 'index']);
     $router->get('/categorie/@id:[0-9]+', [$controller, 'category']);
     $router->get('/produit/@id:[0-9]+', [$controller, 'product']);
-
     $router->get('/admin', [$adminController, 'index']);
     $router->get('/admin/produits', [$adminController, 'productList']);
     $router->get('/admin/produits/ajout', [$adminController, 'productNew']);

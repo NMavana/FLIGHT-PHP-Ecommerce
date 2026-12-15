@@ -229,4 +229,12 @@ class ProduitModel
             $statement->execute(['produit_id' => $productId, 'fichier' => $photo]);
         }
     }
+
+    /**
+     * @return array{id: int, nom: string, prix: float, description: string, note: int, photo: string, categorie_id: int, photos: array<int, string>}|null
+     */
+    public function fiche_produit(int $id): ?array
+    {
+        return $this->findForAdmin($id);
+    }
 }

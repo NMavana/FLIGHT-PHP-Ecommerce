@@ -51,13 +51,17 @@ class WelcomeController
 
     public function product(string $productId): void
     {
-        $product = $this->produitModel->findForAdmin((int) $productId);
-        if ($product === null) {
+        $produit = $this->produitModel->fiche_produit((int) $productId);
+        if ($produit === null) {
             $this->app->notFound();
             return;
         }
 
-        $this->renderPage('single', ['product' => $product], 'Hexashop - ' . $product['nom']);
+        $this->renderPage(
+            'fiche',
+            ['produit' => $produit],
+            'Hexashop - ' . $produit['nom']
+        );
     }
 
     /**
@@ -68,6 +72,7 @@ class WelcomeController
     private function renderPage(string $view, array $data = [], string $title = 'Hexashop'): void
     {
         $data['categories'] = $this->categorieModel->liste_categories();
+        $data['cspNonce'] = (string) $this->app->get('csp_nonce');
 
         $this->app->render('partials/header', ['categories' => $data['categories']], 'header');
         $this->app->render('partials/footer', [], 'footer');
