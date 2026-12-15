@@ -2,27 +2,27 @@
 
 > Fichier à remplir **pendant** le TD (et non à la fin) et à rendre à la racine du dépôt Git, sous le nom `JOURNAL-DE-TRAVAIL.md`.
 > Chaque ligne doit permettre d'identifier **qui** a fait **quoi**, **quand**, avec **quel commit** et **quel prompt**.
-> Supprimer les lignes d'exemple (marquées *Exemple*) avant le rendu.
+> Supprimer les lignes d'exemple (marquées _Exemple_) avant le rendu.
 
 ---
 
 ## 1. Identification
 
-| Champ | Valeur |
-|---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
-| Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Champ                                                   | Valeur                                              |
+| ------------------------------------------------------- | --------------------------------------------------- |
+| Promotion / groupe                                      | P19 Groupe B                                        |
+| Date du TD                                              | 2026/12/15                                          |
+| Dépôt Git (URL)                                         | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
+| Branche rendue                                          | `main`                                              |
+| Dernier commit rendu (hash)                             |                                                     |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
 
 ### Membres du groupe
 
-| N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| N°  | Nom         | Prénom          | Numéro d'étudiant | E-mail                    | Identifiant Git (pseudo et e-mail des commits)   |
+| --- | ----------- | --------------- | ----------------- | ------------------------- | ------------------------------------------------ |
+| 1   | NJATOSOA    | Abrahama Mavana | ETU 4792          | eppsteinalcaida@gmail.com | pseudo:NMavana & e-mail: mavanabrahama@gmail.com |
+| 2   | ANDRYRAKOTO | Diary Messi     | ETU 5068          | diarymessidiary@gmail.com |                                                  |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
+| 3     | Fiche produit                                                     |                       |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
+| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
 
 ---
 
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| _Exemple_ 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
+| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
+| 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
 
 ---
 
@@ -66,28 +66,28 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15/12/2026 15:41
+- **Auteur :** mavana
+- **Outil et modèle :** Antigravity (Gemini 4 Hydrogen)
+- **Étape concernée :** Étape 0 : mise en place technique (vues)
+- **Objectif visé :** Implémenter les vues PHP (`layout.php`, `header.php`, `footer.php`, `home.php`) à partir du template HTML Hexashop.
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+implementez le view alors
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> L'IA a copié les assets dans `public/assets/`, découpé `template/html/index.html` en `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php` et `app/views/home.php` avec des chemins `/assets/...` absolus, puis modifié `WelcomeController::index()` pour assembler ces vues via `renderPage()`.
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée telle quelle`
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Modifications faites par l'étudiant et raison :** Aucune
+- **Vérification :** Vérification syntaxique avec `php -l` sur tous les fichiers créés et modifiés (aucune erreur).
+- **Fichier(s) et commit concernés :** `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php`
+- **Explication personnelle :** Le contrôleur rend d'abord le header, le footer et le contenu de la page dans des variables, puis les injecte dans `layout.php` qui charge les CSS et JS depuis `/assets/`.
 
 ### Prompt n° 2
 
@@ -100,6 +100,7 @@ Un bloc par prompt. Copier le modèle.
 **Prompt envoyé :**
 
 ```text
+
 ```
 
 **Réponse de l'IA (résumé) :**
@@ -113,22 +114,22 @@ Un bloc par prompt. Copier le modèle.
 - **Fichier(s) et commit concernés :**
 - **Explication personnelle :**
 
-*(ajouter autant de blocs que nécessaire)*
+_(ajouter autant de blocs que nécessaire)_
 
 ### Récapitulatif des prompts
 
-| N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
+| --- | ------ | ----- | --------------------------------------------- | ------ |
+| 1   | mavana | 0     | utilisée telle quelle                         | -      |
+| 2   |        |       |                                               |        |
 
 ---
 
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| ---- | ------ | ----- | --------------------------------- | ------------- | ------------------ | ---------------------------------------------------- |
+|      |        |       |                                   |               |                    |                                                      |
 
 ---
 
@@ -143,33 +144,33 @@ git shortlog -sne --all
 ```
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
-|---|---|---|---|
-| | | | |
-| | | | |
+| ------ | ----------------- | --------------------------- | ----------------- |
+|        |                   |                             |                   |
+|        |                   |                             |                   |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
-| Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
-|---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
-| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
+| Question                                                                                     | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
+| -------------------------------------------------------------------------------------------- | ----------------------- | ----------------------- |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ?      |                         |                         |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? |                         |                         |
+| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ?       |                         |                         |
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ?                        |                         |                         |
 
 ---
 
 ## 7. Auto-évaluation
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
-|---|---|---|
-| 0 | | |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| ----- | --------------------------- | -------------------------------- |
+| 0     |                             |                                  |
+| 1     |                             |                                  |
+| 2     |                             |                                  |
+| 3     |                             |                                  |
+| 4     |                             |                                  |
+| 5     |                             |                                  |
+| 6     |                             |                                  |
+| 7     |                             |                                  |
 
 ---
 
@@ -184,4 +185,3 @@ git shortlog -sne --all
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
-
