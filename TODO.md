@@ -13,7 +13,7 @@
 | Promotion / groupe                                      | P19 Groupe B                                        |
 | Date du TD                                              | 2026/12/15                                          |
 | Dépôt Git (URL)                                         | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
-| Branche rendue                                          | `feature/etape-2-produits`                          |
+| Branche rendue                                          | `feature/backoffice-etapes-4-7`                     |
 | Dernier commit rendu (hash)                             |                                                     |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/NMavana/FLIGHT-PHP-Ecommerce.git |
 
@@ -37,11 +37,11 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
 | 1     | Table `categorie`, menu issu de la base                           | Diary Messi           | GitHub Copilot    | terminé | `4be968e`             |
 | 2     | Table `produit`, liste des produits d'une catégorie               | Diary Messi           | GitHub Copilot    | terminé | `454a424`             |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| 3     | Fiche produit                                                     | Diary Messi           | GitHub Copilot    | partiel | `34ef546`             |
+| 4     | Backoffice : ajout et liste                                       | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
+| 5     | Backoffice : modification                                         | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
+| 6     | Backoffice : suppression, photos multiples                        | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
+| 7     | CRUD catégorie, validations                                       | Diary Messi           | GitHub Copilot    | terminé | `34ef546`             |
 
 ---
 
@@ -54,6 +54,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026           | 15:33 | 15:45 | mavana     | 0     | Copie des assets, découpage de `index.html` en `layout.php`, `header.php`, `footer.php`, `home.php` et connexion dans `WelcomeController` | `public/assets/`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `app/Controller/WelcomeController.php` | - | OK |
 | 15/12/2026           | 15:57 | 16:00 | Diary Messi | 1     | Création du schéma SQLite et affichage des catégories en base dans le menu commun | `sql/schema.sql`, `data/shop.db`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/partials/header.php` | `4be968e` | OK |
 | 15/12/2026           | 16:05 | 16:09 | Diary Messi | 2     | Création de la table produit, insertion de trois produits par catégorie et affichage dynamique sur `/categorie/@id` | `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` | `454a424` | OK |
+| 15/12/2026           | 16:14 | 16:24 | Diary Messi | 4-7   | Backoffice produits et catégories : ajout, liste, modification, suppression, validations et photos multiples; fiche produit affiche la galerie | `app/Controller/AdminController.php`, `app/Utils/PhotoUploadService.php`, `app/Model/CategorieModel.php`, `app/Model/ProduitModel.php`, `app/config/routes.php`, `app/views/admin/`, `app/views/single.php`, `sql/schema.sql`, `data/shop.db`, `.gitignore`, `public/uploads/.gitkeep` | `34ef546` | OK |
 
 ---
 
@@ -140,6 +141,31 @@ tu fait le etape 2 dans et creer un autre branche et pusher
 - **Fichier(s) et commit concernés :** `sql/schema.sql`, `data/shop.db`, `app/Model/ProduitModel.php`, `app/Model/CategorieModel.php`, `app/Controller/WelcomeController.php`, `app/config/routes.php`, `app/views/products.php` ; commit `454a424`.
 - **Explication personnelle :** À rédiger individuellement par Diary Messi.
 
+### Prompt n° 4
+
+- **Date et heure :** 15/12/2026 16:12
+- **Auteur :** Diary Messi
+- **Outil et modèle :** GitHub Copilot
+- **Étape concernée :** Backoffice, étapes 4 à 7
+- **Objectif visé :** Créer une nouvelle branche et réaliser le backoffice demandé dans le sujet, puis pousser la branche.
+
+**Prompt envoyé :**
+
+```text
+comme le precedent tu creer un autre branche et tu fait le 6 le backoffice  et les étapes dans le backoffice
+```
+
+**Réponse de l'IA (résumé) :**
+
+> La demande a été interprétée comme le backoffice complet des étapes 4 à 7. Le catalogue a reçu les formulaires CRUD produits et catégories, les contrôles de validation et de CSRF, ainsi que l’upload et le nettoyage de photos multiples.
+
+**Utilisation de la réponse :** `utilisée après modification`
+
+- **Modifications faites par l'étudiant et raison :** La réalisation suit les modèles et les routes FlightPHP présents; la fiche produit affiche aussi les photos pour couvrir l’exigence de l’étape 6.
+- **Vérification :** `composer analyse`, `php -l` sur tous les fichiers PHP et tests HTTP de création, modification, suppression, validation, CSRF, CRUD catégorie et galerie. La base a été restaurée aux données de démonstration après les tests.
+- **Fichier(s) et commit concernés :** `app/Controller/AdminController.php`, `app/Utils/PhotoUploadService.php`, `app/Model/CategorieModel.php`, `app/Model/ProduitModel.php`, `app/config/routes.php`, `app/views/admin/`, `app/views/single.php`, `sql/schema.sql`, `data/shop.db`, `.gitignore`, `public/uploads/.gitkeep` ; commit `34ef546`.
+- **Explication personnelle :** À rédiger individuellement par Diary Messi.
+
 ### Récapitulatif des prompts
 
 | N°  | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
@@ -147,6 +173,8 @@ tu fait le etape 2 dans et creer un autre branche et pusher
 | 1   | mavana | 0     | utilisée telle quelle                         | -      |
 | 2   | Diary Messi | 1 | utilisée après modification | `4be968e` |
 | 3   | Diary Messi | 2 | utilisée après modification | `454a424` |
+| 4   | Diary Messi | 4-7 | utilisée après modification | `34ef546` |
+
 
 ---
 
@@ -191,11 +219,11 @@ git shortlog -sne --all
 | 0     |                             |                                  |
 | 1     | oui                         | Catégories affichées depuis SQLite dans le header commun. |
 | 2     | oui                         | Trois produits de démonstration par catégorie; images issues des assets existants. |
-| 3     |                             |                                  |
-| 4     |                             |                                  |
-| 5     |                             |                                  |
-| 6     |                             |                                  |
-| 7     |                             |                                  |
+| 3     | partiel                     | Fiche et galerie disponibles; quantité et total dynamique restent à faire. |
+| 4     | oui                         | Ajout et liste admin des produits. |
+| 5     | oui                         | Modification des produits et de leurs photos. |
+| 6     | oui                         | Suppression produit avec nettoyage des photos; upload multiple. |
+| 7     | oui                         | CRUD catégories, validations et refus de suppression si la catégorie est utilisée. |
 
 ---
 
